@@ -1,4 +1,4 @@
-FROM node:18.20.7-slim
+FROM node:22.24.0-slim
 ENV APP_ROOT /app/
 
 # wasi-sdk
